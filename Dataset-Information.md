@@ -28,15 +28,15 @@ Color: Grayscale
 
 **Directory Structure:**
 ```
-Data/eyes_dataset/
-├── closed/
-│   ├── img_001.png
-│   ├── img_002.png
-│   └── ...
-└── open/
-    ├── img_001.png
-    ├── img_002.png
-    └── ...
+Data/eyes_dataset/  
+├── closed/  
+│   ├── img_001.png  
+│   ├── img_002.png  
+│   └── ...  
+└── open/  
+    ├── img_001.png  
+    ├── img_002.png  
+    └── ...  
 ```
 
 **Download Instructions:**
