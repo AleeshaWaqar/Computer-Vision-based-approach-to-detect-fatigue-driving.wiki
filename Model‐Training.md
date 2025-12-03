@@ -16,7 +16,7 @@ We train two separate CNN models:
    
 **Run training:**
 ```bash
-cd ~/YOUR_REPO_NAME
+cd ~/Computer-Vision-based Approach to Detect Fatigue Driving
 python3 train_eye_model.py
 ```
 
