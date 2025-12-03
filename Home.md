@@ -2,7 +2,6 @@ Welcome to the Computer-Vision-based-approach-to-detect-fatigue-driving wiki!
 # Driver Fatigue Detection System
 ## Computer Vision-based Real-Time Detection on NVIDIA Jetson Nano
 
-![Project Banner](https://github.com/AleeshaWaqar/Computer-Vision-based-approach-to-detect-fatigue-driving)
 
 ---
 
