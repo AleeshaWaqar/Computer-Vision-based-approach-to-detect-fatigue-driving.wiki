@@ -54,22 +54,6 @@ This project implements a real-time driver fatigue detection system using deep l
 - **[Testing Guide](Testing-Guide)** - How to test the system
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
----
-
-## 🚀 Quick Start
-```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-
-# Navigate to project directory
-cd YOUR_REPO_NAME
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the detector
-python Src/code/fatigue_detector.py
-```
 
 ---
 
