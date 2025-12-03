@@ -14,7 +14,7 @@ The system requires two primary datasets:
 
 ### Dataset 1: Closed vs Open Eyes Dataset
 
-**Source:** [Kaggle - Closed vs Open Eyes](https://www.kaggle.com/datasets/kondapuramabhiteja/closed-vs-open-eyes)
+**Source:** [Kaggle - Closed vs Open Eyes] 
 
 **Description:**
 - Binary classification dataset for eye state detection
