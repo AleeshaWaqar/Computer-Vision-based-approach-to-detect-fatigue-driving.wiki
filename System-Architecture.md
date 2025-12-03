@@ -89,14 +89,6 @@ Input (Eye/Mouth ROI) → Conv2D → MaxPooling → Conv2D → MaxPooling
 → Flatten → Dense → Dropout → Output (Open/Closed)
 ```
 
-**Specifications:**
-- Input: 24x24 grayscale images
-- Filters: 32 → 64
-- Activation: ReLU
-- Output: Sigmoid (binary classification)
-- Loss: Binary Crossentropy
-- Optimizer: Adam
-
 ### 4. Multi-Index Fusion Module
 
 Combines three fatigue indicators:
