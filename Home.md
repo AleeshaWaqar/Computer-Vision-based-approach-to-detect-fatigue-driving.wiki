@@ -2,7 +2,7 @@ Welcome to the Computer-Vision-based-approach-to-detect-fatigue-driving wiki!
 # Driver Fatigue Detection System
 ## Computer Vision-based Real-Time Detection on NVIDIA Jetson Nano
 
-![Project Banner](https://via.placeholder.com/800x200/0066cc/ffffff?text=Driver+Fatigue+Detection+System)
+![Project Banner](https://github.com/AleeshaWaqar/Computer-Vision-based-approach-to-detect-fatigue-driving)
 
 ---
 
@@ -74,10 +74,10 @@ This project implements a real-time driver fatigue detection system using deep l
    - Tracks blink patterns and drowsiness
 
 2. **Mouth Opening Rate (MOR)** 
-   - Detects yawning (3-5 second duration)
+   - Detects yawning  
 
 3. **Head Non-Positive Face Rate (HNFR)** 
-   - Monitors head pose deviations > 20%
+   - Monitors head pose deviations  
 
 ---
 
