@@ -252,9 +252,8 @@ print(f"Balance Ratio: {mouth_closed/mouth_open:.2f}")
 
 ### Recommended Split Ratio
 ```
-Training Set:   70% (for model learning)
-Validation Set: 15% (for hyperparameter tuning)
-Test Set:       15% (for final evaluation)
+Training Set:   80% (for model learning)
+Test Set:       20% (for final evaluation)
 ```
 
 ### Split Script
