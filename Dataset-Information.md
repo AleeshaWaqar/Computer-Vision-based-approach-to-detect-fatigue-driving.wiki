@@ -14,7 +14,7 @@ The system requires two primary datasets:
 
 ### Dataset 1: Closed vs Open Eyes Dataset
 
-**Source:** [Kaggle - Closed vs Open Eyes] 
+**Source:** [Kaggle - Closed vs Open Eyes](https://www.kaggle.com/datasets/sehriyarmemmedli/open-closed-eyes-dataset)
 
 **Description:**
 - Binary classification dataset for eye state detection
@@ -47,7 +47,7 @@ kaggle datasets download -d kondapuramabhiteja/closed-vs-open-eyes
 unzip closed-vs-open-eyes.zip -d eyes_dataset/
 
 # Method 2: Manual Download
-# 1. Visit: https://www.kaggle.com/datasets/kondapuramabhiteja/closed-vs-open-eyes
+# 1. Visit:  https://www.kaggle.com/datasets/sehriyarmemmedli/open-closed-eyes-dataset
 # 2. Click "Download"
 # 3. Extract to Data/eyes_dataset/
 ```
@@ -97,7 +97,7 @@ kaggle datasets download -d davidvazquezcic/yawn-dataset
 unzip yawn-dataset.zip -d mouth_dataset/
 
 # Method 2: Manual Download
-# 1. Visit: https://www.kaggle.com/datasets/davidvazquezcic/yawn-dataset
+# 1. Visit:  https://www.kaggle.com/datasets/davidvazquezcic/yawn-dataset
 # 2. Click "Download"
 # 3. Extract to Data/mouth_dataset/
 ```
