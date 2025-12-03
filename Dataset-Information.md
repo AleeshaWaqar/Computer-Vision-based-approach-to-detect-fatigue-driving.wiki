@@ -52,14 +52,6 @@ unzip closed-vs-open-eyes.zip -d eyes_dataset/
 # 3. Extract to Data/eyes_dataset/
 ```
 
-**Sample Images:**
-
-| Closed Eyes | Open Eyes |
-|-------------|-----------|
-| ![Closed](closed_example.png) | ![Open](open_example.png) |
-
----
-
 ## Mouth State Dataset
 
 ### Dataset 2: Yawn Dataset
