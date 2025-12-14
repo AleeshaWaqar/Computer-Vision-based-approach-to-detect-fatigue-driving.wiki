@@ -504,13 +504,7 @@ Head Non-Positive Face Rate | HNFR | 0.5 | Pitch/roll angles exceed 20% deviatio
 <hr>
 <h2>Datasets Referenced</h2>
 <ul>
-<li><strong>CEW Dataset</strong> - Closed Eyes in the Wild</li>
-<li><strong>MRL Dataset</strong> - Machine Recognition Laboratory Eye Dataset</li>
-<li><strong>UTA-RLDD</strong> - UT Arlington Real-Life Drowsiness Dataset</li>
-<li><strong>NTHU-DDD</strong> - National Tsing Hua University Driver Drowsiness Detection</li>
-<li><strong>YawDD</strong> - Yawn Detection Dataset</li>
-<li><strong>KouBM-DFD</strong> - Drowsy Face Detection Dataset</li>
-<li><strong>YEC</strong> - YouTube Eye State Classification (derived from AVSpeech)</li>
+ 
 </ul>
 <hr>
  
