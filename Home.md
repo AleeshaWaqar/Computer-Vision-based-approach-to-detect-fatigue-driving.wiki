@@ -38,8 +38,7 @@ This project implements a real-time driver fatigue detection system using deep l
 ## 📚 Wiki Contents
 
 ### Technical Documentation
-- **[System Architecture](System-Architecture)** - Overview of system components and design
-- **[Installation Guide](Installation-Guide)** - Complete setup instructions
+- **[System Architecture](System-Architecture)** - Overview of system components and design 
 - **[Code Documentation](Code-Documentation)** - Detailed code explanations
 - **[Model Training](Model-Training)** - Training procedures and datasets
 
@@ -47,11 +46,6 @@ This project implements a real-time driver fatigue detection system using deep l
 - **[Literature Review](Literature-Review)** - Comprehensive review of related work
 - **[Methodology](Methodology)** - Detection algorithms and techniques
 - **[Results & Analysis](Results-and-Analysis)** - Performance metrics and evaluation
-
-### Deployment
-- **[Jetson Nano Setup](Jetson-Nano-Setup)** - Platform-specific configuration
-- **[Testing Guide](Testing-Guide)** - How to test the system
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 
 ---
