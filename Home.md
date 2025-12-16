@@ -40,7 +40,6 @@ This project implements a real-time driver fatigue detection system using deep l
 ### Technical Documentation
 - **[System Architecture](System-Architecture)** - Overview of system components and design 
 - **[Code Documentation](Code-Documentation)** - Detailed code explanations
-- **[Model Training](Model-Training)** - Training procedures and datasets
 
 ### Research & Theory
 - **[Literature Review](Literature-Review)** - Comprehensive review of related work
