@@ -67,16 +67,28 @@ This project implements a real-time driver fatigue detection system using deep l
 
 ## 📊 Detection Features
 
-### Multi-Index Fusion Strategy
+### Core Detection Modules
 
-1. **Eye Closure Rate (ECR)**
-   - Tracks blink patterns and drowsiness
+#### Eye Analysis
+- **Eye Aspect Ratio (EAR)**: Geometric measurement for blink detection
+- **PERCLOS**: Percentage of time eyes are closed over a period (primary fatigue indicator)
+- **Eye State CNN**: Binary classifier (open/closed) using cropped eye regions
+- **Eye Closure Rate (ECR)**: Derived from above metrics to track blink patterns
 
-2. **Mouth Opening Rate (MOR)** 
-   - Detects yawning  
+#### Mouth Analysis  
+- **Mouth Aspect Ratio (MAR)**: Geometric measurement for mouth opening
+- **Yawn Detection CNN**: Classifies mouth regions as yawn/no-yawn
+- **Mouth Opening Rate (MOR)**: Tracks yawning frequency and duration
 
-3. **Head Non-Positive Face Rate (HNFR)** 
-   - Monitors head pose deviations  
+#### Head Pose Analysis
+- **Head Pose Estimation (PnP)**: Calculates pitch, yaw, roll from facial landmarks
+- **Head Non-Positive Face Rate (HNFR)**: Monitors deviations from frontal view
+
+### Supporting Infrastructure
+- **MTCNN**: Real-time face and landmark detection
+- **Temporal Thresholding**: Frame counting for sustained events
+- **Rule-Based Fusion**: Combines all metrics for final fatigue decision
+- **OpenCV Pipeline**: Real-time video processing and visualization 
 
 ---
 
