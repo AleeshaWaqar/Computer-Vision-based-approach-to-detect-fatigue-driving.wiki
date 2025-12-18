@@ -495,9 +495,7 @@ Head Non-Positive Face Rate | HNFR | 0.5 | Pitch/roll angles exceed 20% deviatio
 <ul>
 <li>[[Home]] - Project overview and quick start</li>
 <li>[[System Architecture]] - Detailed system design and components</li>
-<li>[[Installation Guide]] - Complete setup instructions for Jetson Nano</li>
 <li>[[Methodology]] - Implementation of detection algorithms</li>
-<li>[[Model Training]] - Training procedures and datasets</li>
 <li>[[Results &amp; Analysis]] - Performance metrics and evaluation</li>
 <li>[[Code Documentation]] - Detailed code explanations and API reference</li>
 </ul>
