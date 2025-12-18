@@ -8,7 +8,7 @@ The Driver Fatigue Detection System implements a multi-modal architecture combin
 
 The detection pipeline consists of the following stages:
 
-1. **Video Input Acquisition**: Real-time video capture from CSI camera module or USB webcam
+1. **Video Input Acquisition**: Real-time video capture from Raspberry pi camera module o 
 2. **Face Detection & Landmark Extraction**: MTCNN processes each frame to detect faces and extract facial keypoints
 3. **Feature Extraction**: Eye and mouth regions are cropped based on detected landmarks
 4. **Parallel Analysis Modules**: Multiple detection algorithms run simultaneously
